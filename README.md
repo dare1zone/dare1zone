@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Emmanuel Bolawa 👋
 
-<!--
-**dare1zone/dare1zone** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineer and QA Automation Engineer based in the United Kingdom.
 
-Here are some ideas to get you started:
+🎓 MSc Software Engineering (Distinction) – De Montfort University
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical Skills
+
+Python  
+Selenium Test Automation  
+REST API Testing  
+SQL Databases  
+CI/CD Pipelines  
+Machine Learning (TensorFlow)
+
+## Featured Projects
+
+🔬 Skin Lesion AI Diagnosis  
+Deep learning system for skin lesion classification using TensorFlow, Grad-CAM and LIME.
+
+⚙️ Selenium Automation Framework  
+Automation testing framework using Selenium WebDriver and Page Object Model.
+
+## Interests
+
+Automation testing  
+Backend engineering  
+AI-powered applications  
